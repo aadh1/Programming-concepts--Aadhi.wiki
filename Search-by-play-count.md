@@ -3,4 +3,4 @@
 
 
 
-In the terminal box a question will pop up to ask for search by play count. When yes is typed in, it will ask for a play count value in order to display songs above that value.
+In the terminal box a question will pop up to ask for search by play count. When yes is typed in, it will ask for a play count value in order to display songs above that value. The three songs that are above the play count of 900 is displayed with a send-off message for using the program.
